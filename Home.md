@@ -2,8 +2,6 @@
 
 In this class I hope to learn more about networking and using GUIs. I think implementing GUIs into my projects will make them more accessible to new users. I also want to learn networking withing coding projects as those types of problems seem to be more connected with the real world. I can't wait to create programs in this class in which I need to be more focused on the user side, instead of just solving the problem.
 
-[Figure 2.4 Welcome3](Figure 2.4 Welcome3)
-
 ## Oral Exam 1
 
 [S27_MachineLearning_Easy](S27_MachineLearning_Easy)
